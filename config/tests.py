@@ -1,5 +1,6 @@
 from django.test import SimpleTestCase
 
+
 class HealthEndpointTests(SimpleTestCase):
     def test_health_returns_ok(self):
         response = self.client.get("/health/")
